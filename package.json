@@ -5,9 +5,9 @@
   "main": "backend/server.js",
   "scripts": {
     "test": "echo",
-    "start": "node backend/server.js",
-    "start-client": "npm start --prefix frontend",
-    "dev": "concurrently \"npm run start\" \"npm run start-client\""
+    "start": "node init && node backend/server.js",
+    "start-client": "node init && npm start --prefix frontend",
+    "dev": "node init && concurrently \"npm run start\" \"npm run start-client\""
   },
   "author": "itsCodeWithDEv",
   "license": "ISC",

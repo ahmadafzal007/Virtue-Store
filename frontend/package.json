@@ -35,8 +35,8 @@
     "swiper": "^8.4.7"
   },
   "scripts": {
-    "start": "react-scripts --openssl-legacy-provider start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts --openssl-legacy-provider start",
+    "build": "node init && react-scripts build",
     "test": "test",
     "eject": "react-scripts eject"
   },
@@ -60,6 +60,7 @@
   },
   "proxy": "http://localhost:5000",
   "devDependencies": {
+    "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
     "eslint-config-react-app": "^7.0.1"
   }
 }
