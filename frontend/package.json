@@ -40,8 +40,8 @@
     "web-vitals": "^3.4.0"
   },
   "scripts": {
-    "start": "react-scripts --openssl-legacy-provider start",
-    "build": "react-scripts build",
+    "start": "node init && react-scripts --openssl-legacy-provider start",
+    "build": "node init && react-scripts build",
     "test": "test",
     "eject": "react-scripts eject"
   },
